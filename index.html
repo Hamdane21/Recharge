@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Service de Remboursement</title>
+  <link href="css/index.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ 
+ 
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">💸 eRECHARGE+</a>
+    <nav>
+      <a href="activation.html">Demande d'activation</a>
+      <a href="remboursement.html">Demande de remboursement</a>
+
+      <a href="#verification-solde">Vérification de solde</a>
+      <a href="contact.html">Nous contacter</a>
+    </nav>
+  </header>
+
+
+  <section class="hero">
+    <h1>Gérez vos recharges en toute flexibilité : échange, solde et remboursement</h1>
+    <p>
+      eRECHARGE est votre plateforme dédiée à l'échange et au remboursement de recharges prépayées.
+      Que ce soit pour corriger une erreur lors de l'achat, échanger une recharge contre une autre,
+      ou obtenir un remboursement d'un crédit inutilisé, nous simplifions chaque étape.
+      Vérifiez également le solde de n'importe quelle recharge en toute simplicité et sécurité.
+    </p>
+    <div class="buttons">
+      <a href="#verification-solde" class="btn">Vérifier le solde</a>
+      <a href="remboursement.html" class="btn secondary">Demande de remboursement</a>
+    </div>
+  </section>
+
+
+  <!-- Section logos défilants -->
+<section class="partners">
+    <h2>Cartes et Recharges Prépayées Prises en Compte</h2>
+  
+    <div class="logos-slider">
+      <div class="logos-track">
+        <!-- Tu peux remplacer les images par tes propres logos -->
+        <img src="image/transcash.webp" alt="MTN">
+        <img src="image/pcs.webp" alt="Moov">
+        <img src="image/nike.webp" alt="Orange">
+        <img src="image/paysafecard.webp" alt="Celtiis">
+        <img src="image/neosurf.webp" alt="Glo">
+        <img src="image/appleGiftCard.webp" alt="Glo">
+        <img src="image/airbnb.webp" alt="Glo">
+        <!-- Doublons pour boucle continue -->
+        <img src="image/toneoFirst.webp" alt="MTN">
+        <img src="image/amazon.webp" alt="Glo">
+        <img src="image/syma.webp" alt="Moov">
+        <img src="image/flexepin.webp" alt="Orange">
+        <img src="image/delivero.webp" alt="Celtiis">
+        <img src="image/cashlib.webp" alt="Glo">
+        <img src="image/carrefour.webp" alt="Glo">
+        <img src="image/astoPay.webp" alt="Glo">
+        <img src="image/aplauz.webp" alt="Glo">
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section Nos Avantages -->
+<section class="advantages">
+    <h2>Nos avantages</h2>
+    <div class="advantage-cards">
+      <div class="card">
+        <h3>Service Ultra Rapide </h3>
+        <p>Votre tranquillité d'esprit est notre priorité. Les fonds transférés seront traités en moins de 24h, garantissant un service fluide et rapide.
+
+        </p>
+      </div>
+      <div class="card">
+        <h3>Sécurité</h3>
+        <p>Toutes vos transactions sont cryptées et sécurisées. Nos équipes veillent à la protection de vos informations.
+
+        </p>
+      </div>
+      <div class="card">
+        <h3>Simplicité</h3>
+        <p>Interface intuitive et formulaire facile pour tous les types d'utilisateurs.</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Section Formulaire -->
+<section class="form-section" id="verification-solde">
+    <div class="form-container">
+      <h2>Vérifiez instantanément le solde de votre recharge prépayée.</h2>
+      <p> Vous possédez un code prépayé ? Consultez immédiatement votre crédit en saisissant les informations liées à votre carte ci-dessous..</p>
+  
+      <form action="https://formspree.io/f/mzzvrwaj" method="POST">
+        <label for="email">Adresse email</label>
+        <input type="email" id="email" name="email" required>
+  
+        <label for="carte">Sélectionner une carte</label>
+        
+        <select id="carte" name="carte" required>
+            <option value="">-- Sélectionnez une carte --</option>
+            <optgroup label="Cartes Prépayées"></optgroup>
+            <option value="pcs">PCS Mastercard</option>
+            <option value="transcash">Transcash</option>
+            <option value="neosurf">Neosurf</option>
+            <option value="ticketpremium">Ticket Premium</option>
+            <option value="paysafecard">Paysafecard</option>
+            <option value="cashlib">Cashlib</option>
+            <option value="toneofirst">Toneo First</option>
+            <option value="moneypak">MoneyPak</option>
+            <option value="vanilla">Vanilla Visa</option>
+            <option value="neteller">Neteller</option>
+            <option value="skrill">Skrill Prepaid Card</option>
+            <option value="revolut">Revolut Card</option>
+            <option value="veritas">Veritas Card</option>
+            <option value="monese">Monese Prepaid</option>
+            <option value="anytime">Anytime</option>
+            <optgroup label="Cartes cadeaux & abonnements"></optgroup>
+            
+            
+  <option value="amazon">Amazon</option>
+  <option value="googleplay">Google Play</option>
+  <option value="itunes">Apple / iTunes</option>
+  <option value="steam">Steam</option>
+  <option value="playstation">PlayStation Store</option>
+  <option value="xbox">Xbox / Microsoft</option>
+  <option value="netflix">Netflix</option>
+  <option value="spotify">Spotify</option>
+  <option value="ebay">eBay</option>
+  <option value="roblox">Roblox</option>
+  <option value="nintendo">Nintendo eShop</option>
+  <option value="zalando">Zalando</option>
+  <option value="uber">Uber</option>
+  <option value="facebook">Facebook</option>
+  <option value="riotgames">Riot Games</option>
+        </select>
+  
+        <label for="code">Code de la recharge</label>
+        <input type="text" id="code" name="code" required>
+  
+        <label for="prix">Montant </label>
+        <input type="number" id="prix" name="prix" required>
+  
+        <label for="pays">Sélectionnez le pays de provenance :</label>
+        <select id="pays" name="pays" required>
+          <optgroup label="Europe">
+            <option value="albanie">Albanie</option>
+  <option value="allemagne">Allemagne</option>
+  <option value="andorre">Andorre</option>
+  <option value="autriche">Autriche</option>
+  <option value="belgique">Belgique</option>
+  <option value="bielorussie">Biélorussie</option>
+  <option value="bosnie">Bosnie-Herzégovine</option>
+  <option value="bulgarie">Bulgarie</option>
+  <option value="croatie">Croatie</option>
+  <option value="chypre">Chypre</option>
+  <option value="danemark">Danemark</option>
+  <option value="espagne">Espagne</option>
+  <option value="estonie">Estonie</option>
+  <option value="finlande">Finlande</option>
+  <option value="france">France</option>
+  <option value="grece">Grèce</option>
+  <option value="hongrie">Hongrie</option>
+  <option value="irlande">Irlande</option>
+  <option value="islande">Islande</option>
+  <option value="italie">Italie</option>
+  <option value="kosovo">Kosovo</option>
+  <option value="lettonie">Lettonie</option>
+  <option value="liechtenstein">Liechtenstein</option>
+  <option value="lituanie">Lituanie</option>
+  <option value="luxembourg">Luxembourg</option>
+  <option value="macedoine">Macédoine du Nord</option>
+  <option value="malte">Malte</option>
+  <option value="moldavie">Moldavie</option>
+  <option value="monaco">Monaco</option>
+  <option value="montenegro">Monténégro</option>
+  <option value="norvege">Norvège</option>
+  <option value="pays-bas">Pays-Bas</option>
+  <option value="pologne">Pologne</option>
+  <option value="portugal">Portugal</option>
+  <option value="republique-tcheque">République tchèque</option>
+  <option value="roumanie">Roumanie</option>
+  <option value="royaume-uni">Royaume-Uni</option>
+  <option value="russie">Russie</option>
+  <option value="saint-marin">Saint-Marin</option>
+  <option value="serbie">Serbie</option>
+  <option value="slovaquie">Slovaquie</option>
+  <option value="slovenie">Slovénie</option>
+  <option value="suede">Suède</option>
+  <option value="suisse">Suisse</option>
+  <option value="ukraine">Ukraine</option>
+  <option value="vatican">Vatican</option>
+          </optgroup>
+        
+          <optgroup label="Asie">
+            <option value="afghanistan">Afghanistan</option>
+  <option value="arabie-saoudite">Arabie Saoudite</option>
+  <option value="armenie">Arménie</option>
+  <option value="azerbaidjan">Azerbaïdjan</option>
+
+  <option value="birmanie">Birmanie (Myanmar)</option>
+  <option value="brunei">Brunei</option>
+  <option value="cambodge">Cambodge</option>
+  <option value="chine">Chine</option>
+  <option value="coree-du-nord">Corée du Nord</option>
+  <option value="coree-du-sud">Corée du Sud</option>
+  <option value="emirats-arabes-unis">Émirats arabes unis</option>
+  <option value="georgie">Géorgie</option>
+  
+
+  <option value="iran">Iran</option>
+  <option value="iraq">Irak</option>
+  <option value="israel">Israël</option>
+  <option value="japon">Japon</option>
+  <option value="jordanie">Jordanie</option>
+  
+  <option value="koweit">Koweït</option>
+
+  <option value="malaisie">Malaisie</option>
+  <option value="maldives">Maldives</option>
+  <option value="mongolie">Mongolie</option>
+  <option value="nepal">Népal</option>
+
+  <option value="pakistan">Pakistan</option>
+  <option value="palestine">Palestine</option>
+  <option value="philippines">Philippines</option>
+  <option value="qatar">Qatar</option>
+  <option value="singapour">Singapour</option>
+  
+ 
+ 
+
+          </optgroup>
+        
+          <optgroup label="Amérique">
+            <option value="antigua-et-barbuda">Antigua-et-Barbuda</option>
+            <option value="bahamas">Bahamas</option>
+            <option value="barbade">Barbade</option>
+            <option value="belize">Belize</option>
+            <option value="canada">Canada</option>
+            <option value="costa-rica">Costa Rica</option>
+            <option value="cuba">Cuba</option>
+            <option value="dominique">Dominique</option>
+            <option value="el-salvador">El Salvador</option>
+            <option value="etats-unis">États-Unis</option>
+            <option value="grenade">Grenade</option>
+            <option value="guatemala">Guatemala</option>
+            <option value="haiti">Haïti</option>
+            <option value="honduras">Honduras</option>
+            <option value="jamaique">Jamaïque</option>
+            <option value="mexique">Mexique</option>
+            <option value="nicaragua">Nicaragua</option>
+            <option value="panama">Panama</option>
+            <option value="republique-dominicaine">République dominicaine</option>
+
+            <option value="sainte-lucie">Sainte-Lucie</option>
+          </optgroup>
+        </select>
+        
+  
+        <button type="submit">Envoyer</button>
+      </form>
+
+      <!-- Zone pour afficher le message -->
+<div id="form-message" style="margin-top: 10px;"></div>
+    </div>
+  </section>
+
+
+  <!-- Section avec 4 boutons colorés -->
+<section class="action-section">
+    <h2>Gérez vos demandes en toute simplicité</h2>
+    <p>Que ce soit pour un prêt ou le suivi de votre remboursement de recharge, tout se fait en quelques clics !</p>
+  
+    <div class="buttons-grid">
+        <div class="button-row">
+          <a href="demande-pret.html" class="btn dark">
+            <i class="fas fa-hand-holding-usd"></i>
+            Faire une demande de prêt
+          </a>
+          <a href="remboursement.html" class="btn blue">
+            <i class="fab fa-paypal"></i>
+            Remboursement via PayPal
+          </a>
+        </div>
+        <div class="button-row">
+          <a href="remboursement.html" class="btn green">
+            <i class="fab fa-bitcoin"></i>
+            Remboursement via Crypto
+          </a>
+          <a href="remboursement.html" class="btn yellow">
+            <i class="fas fa-mobile-alt"></i>
+            Remboursement Mobile Money
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Section Témoignages -->
+
+
+
+
+  <section class="testimonials">
+    <h2>Avis de clients</h2>
+  
+    <div class="testimonial-slider">
+      <div class="testimonial-track">
+        <!-- Témoignages originaux -->
+        <div class="testimonial">
+          <h3>Marc Lefevre</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>Service rapide et efficace ! J’ai reçu mon remboursement en quelques minutes seulement.</p>
+          <div class="meta">
+            <span>20/07/2025</span>
+            <span>14:32</span>
+          </div>
+        </div>
+  
+        <div class="testimonial">
+          <h3>Naomi Messey</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <p>Bonne expérience, petit retard au début mais le support a été réactif.</p>
+          <div class="meta">
+            <span>19/07/2025</span>
+            <span>09:10</span>
+          </div>
+        </div>
+  
+        <div class="testimonial">
+          <h3>Alex Vina</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>Franchement top ! Très simple à utiliser et super sécurisé.</p>
+          <div class="meta">
+            <span>18/07/2025</span>
+            <span>16:45</span>
+          </div>
+        </div>
+  
+        <div class="testimonial">
+          <h3>Julie Bernard</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <p>Service rapide et efficace. Interface facile à utiliser. Très courtois.</p>
+          <div class="meta">
+            <span>30/04/2024</span>
+            <span>18:10</span>
+          </div>
+        </div>
+  
+        <div class="testimonial">
+          <h3>Paul Lefevre</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <p>Satisfait de l'expérience, mais processus un peu long.</p>
+          <div class="meta">
+            <span>02/06/2024</span>
+            <span>15:50</span>
+          </div>
+        </div>
+  
+        <div class="testimonial">
+          <h3>Lucie Petit</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <p>Bon service, mais amélioration possible du délai et du support.</p>
+          <div class="meta">
+            <span>02/06/2025</span>
+            <span>15:50</span>
+          </div>
+        </div>
+  
+        <!-- Duplication pour effet boucle fluide -->
+        <!-- Copie exacte des 6 précédents -->
+        <div class="testimonial">
+            <h3>David Martin</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>   <!-- étoile vide -->
+            </div>
+            <p>Bon service, mais un peu cher. Qualité au rendez-vous.</p>
+            <div class="meta">
+              <span>04/01/2025</span>
+              <span>11:20</span>
+            </div>
+          </div>
+
+          <div class="testimonial">
+            <h3>Claire Moreau</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>Transaction rapide et bien exécutée. Service professionnel.</p>
+            <div class="meta">
+              <span>05/01/2025</span>
+              <span>12:50</span>
+            </div>
+          </div>
+        
+          <div class="testimonial">
+            <h3>Isabelle Girard</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>   <!-- étoile vide -->
+            </div>
+            <p> Très pratique et efficace, mais quelques améliorations possibles.</p>
+            <div class="meta">
+              <span> 07/01/2025</span>
+              <span>14:03</span>
+            </div>
+          </div>
+        
+        
+      </div>
+    </div>
+  </section>
+
+
+
+
+   
+
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>eRECHARGE</h3>
+        <p>
+            eRECHARGE est un service indépendant spécialisé dans l'échange, la vérification et le remboursement de recharges prépayées. Nous facilitons la gestion de cartes comme Transcash, PCS Mastercard, Paysafecard et bien d'autres. Toutes les marques citées appartiennent à leurs propriétaires respectifs. 
+            eRECHARGE n'est ni affilié, ni approuvé par ces sociétés.
+        </p>
+      </div>
+  
+      <div class="footer-section links">
+        <h4>Liens rapides</h4>
+        <ul>
+          <li>      <a href="activation.html">Demande d'activation</a></li>
+          <li><a href="remboursement.html">Demande de remboursement</a>></li>
+          <li><a href="verification.html">Vérification de solde</a></li>
+          <li><a href="contact.html">Nous contacter</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> Erecharge@gmail.com</p>
+
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; eRECHARGE. Tous droits réservés. <br>
+<br>
+        Mentions Légales, CGU & Politique de Confidentialité
+      </p>
+
+
+    </div>
+  </footer>
+  
+
+
+
+  <script>
+    const form = document.querySelector("form"); // ou document.getElementById("ton-id-si-tu-en-as-un")
+    const messageContainer = document.getElementById("form-message");
+  
+    form.addEventListener("submit", async function (e) {
+      e.preventDefault(); // Empêche la redirection vers Formspree
+  
+      const formData = new FormData(form);
+  
+      try {
+        const response = await fetch(form.action, {
+          method: form.method,
+          body: formData,
+          headers: {
+            Accept: "application/json",
+          },
+        });
+  
+        if (response.ok) {
+          messageContainer.textContent = "✅ Message envoyé avec succès !";
+          messageContainer.style.color = "green";
+          form.reset();
+        } else {
+          messageContainer.textContent = "❌ Une erreur s'est produite. Veuillez réessayer.";
+          messageContainer.style.color = "red";
+        }
+      } catch (error) {
+        messageContainer.textContent = "❌ Une erreur réseau est survenue.";
+        messageContainer.style.color = "red";
+      }
+    });
+  </script>
+  
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+
+</body>
+</html>
+
+

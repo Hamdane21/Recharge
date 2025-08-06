@@ -1,0 +1,494 @@
+
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: color 0.3s;
+  }
+  
+  nav a:hover {
+    color: #ffeb3b;
+  }
+
+
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: inherit; /* garde la même couleur que le reste */
+    text-decoration: none; /* enlève le soulignement */
+    cursor: pointer;
+  }
+
+  .logo:hover {
+    opacity: 0.8;
+    transform: scale(1.02);
+    transition: all 0.2s ease-in-out;
+  }
+  
+  
+  /* RESET de base */
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    /* Police globale */
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f5f7fa;
+    }
+    
+    /* HEADER / MENU */
+    header {
+      background-color:#111;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+    
+    nav a:hover {
+      color: #ffeb3b;
+    }
+    
+    /* SECTION ACCUEIL */
+    .hero {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+    
+    .hero h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: black;
+    }
+    
+    .hero p {
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+    
+    /* BOUTONS */
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    
+    .btn {
+      background-color:black;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 20px;
+      transition: background 0.3s;
+    }
+
+ 
+  
+  
+  
+  .number {
+    background-color: #007BFF; /* bleu */
+    color: white;
+    font-weight: bold;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    font-size: 26px;
+  }
+  
+
+
+  /* SECTION BLEUE */
+.blue-section {
+    background-color: #111;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  /* FORMULAIRE FOND BLANC */
+  .form-container {
+    background-color: #fff;
+    padding: 30px 25px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  
+  .form-container h2 {
+    text-align: center;
+    color: black;
+    margin-bottom: 10px;
+  }
+  
+  .form-container p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #555;
+  }
+  
+  form label {
+    display: block;
+    margin-top: 15px;
+    ;
+  }
+  
+  form input, form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  form button {
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    width: 100%;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  
+  form button:hover {
+    background-color: #003060;
+  }
+  
+  /* Recharge card */
+  .recharge-group {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+  }
+  .recharge-group h5 {
+    margin-bottom: 25px;
+    color: black;
+  }
+  
+
+   /* SECTION AVANTAGES */
+.advantages {
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+  }
+  
+  .advantages h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+    
+  }
+  
+  .advantage-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+  }
+  
+  .card {
+    background-color: #f9f9f9;
+    border: 2px solid #f9f9f9c6;
+    border-radius: 50px;
+    padding: 45px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card h3 {
+    color: #333;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  
+  .card p {
+    color: #555;
+    font-size: 15px;
+  } 
+
+
+  .footer {
+    background-color: #111;
+    color: #eee;
+    padding: 40px 20px 10px;
+    font-size: 14px;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .footer-section {
+    flex: 1 1 250px;
+  }
+  
+  .footer-section h3,
+  .footer-section h4 {
+    color: #28a745;
+    margin-bottom: 15px;
+  }
+  
+  .footer-section p,
+  .footer-section li,
+  .footer-section a {
+    color: #ccc;
+    margin-bottom: 10px;
+    text-decoration: none;
+  }
+  
+  .footer-section a:hover {
+    color: #28a745;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    color: #aaa;
+  }
+  
+
+  .tarif-table {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    background-color: #f4f4f4;
+  }
+  
+  .table-container {
+    max-width: 1000px;
+    width: 100%;
+  }
+  
+  table {
+    width: 100%;
+    border: 2px solid #ccc;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #ffffff;
+    padding: 20px;
+  }
+  
+  .table-title th {
+    background-color: #111;
+    color: white;
+    font-size: 24px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .table-header th {
+    background-color: #e9ecef;
+    color: #333;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 18px;
+    text-align: center;
+  }
+  
+  td {
+    padding: 18px 25px;
+    font-size: 16px;
+    text-align: center;
+    color: #333;
+  }
+  
+  /* Supprime les lignes intérieures */
+  td, th {
+    border: none;
+  }
+
+  td.duree {
+    color: green;
+    font-weight: bold;
+  }
+  
+
+
+
+  .clickable-section {
+    padding: 60px 20px;
+    background-color: #f8f8f8;
+    text-align: center;
+  }
+  
+  .clickable-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  
+  .clickable-section p {
+    font-size: 25px;
+    margin-bottom: 40px;
+    color: #555;
+  }
+  
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .card {
+    flex: 1 1 calc(25% - 20px);
+    max-width: 380px;
+    background-color: white;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .card h3 {
+    font-weight: 800;
+    margin-bottom: 10px;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    border-color: #111;
+    
+  }
+
+     /* SECTION 3 CADRES */
+.three-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    flex-wrap: wrap; /* pour que ça s'adapte en mobile */
+  }
+   
+
+  .loan-offers-section {
+    padding: 60px 20px;
+    background-color: #f7f9fc;
+    text-align: center;
+  }
+  
+  .section-title {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  
+  .section-subtitle {
+    font-size: 25px;
+    margin-bottom: 40px;
+    color: #555;
+  }
+  
+  .offers-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .offers-row {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .offer-box {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    width: 400px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+  }
+  
+  .offer-box h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: black;
+  }
+  
+  .offer-box p {
+    margin: 8px 0;
+  }
+  
+  .btn-choose {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #111;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .btn-choose:hover {
+    background-color: #0056b3;
+  }
+  
+
+
+  
+ 
+  
+    
+    

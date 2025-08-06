@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Service de Remboursement</title>
+  <link href="css/echange.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+ 
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">💸 eRECHARGE+</a>
+    <nav>
+        <a href="activation.html">Demande d'activation</a>
+        <a href="remboursement.html">Demande de remboursement</a>
+
+        <a href="verification.html#verification-solde">Vérification de solde</a>
+        <a href="contact.html">Nous contacter</a>
+      </nav>
+  </header>
+
+
+  <section class="hero">
+    <h1>Gérez vos recharges en toute flexibilité : échange, solde et remboursement</h1>
+    <p>
+      eRECHARGE est votre plateforme dédiée à l'échange et au remboursement de recharges prépayées.
+      Que ce soit pour corriger une erreur lors de l'achat, échanger une recharge contre une autre,
+      ou obtenir un remboursement d'un crédit inutilisé, nous simplifions chaque étape.
+      Vérifiez également le solde de n'importe quelle recharge en toute simplicité et sécurité.
+    </p>
+    <div class="buttons">
+      <a href="#" class="btn">Commencer l'échange</a>
+      
+    </div>
+  </section>
+
+
+  <!-- Section logos défilants -->
+<section class="partners">
+    <h2>Cartes et Recharges Prépayées Prises en Compte</h2>
+  
+    <div class="logos-slider">
+      <div class="logos-track">
+        <!-- Tu peux remplacer les images par tes propres logos -->
+        <img src="https://via.placeholder.com/100x50?text=MTN" alt="MTN">
+        <img src="https://via.placeholder.com/100x50?text=Moov" alt="Moov">
+        <img src="https://via.placeholder.com/100x50?text=Orange" alt="Orange">
+        <img src="https://via.placeholder.com/100x50?text=Celtiis" alt="Celtiis">
+        <img src="https://via.placeholder.com/100x50?text=Glo" alt="Glo">
+        <!-- Doublons pour boucle continue -->
+        <img src="https://via.placeholder.com/100x50?text=MTN" alt="MTN">
+        <img src="https://via.placeholder.com/100x50?text=Moov" alt="Moov">
+        <img src="https://via.placeholder.com/100x50?text=Orange" alt="Orange">
+        <img src="https://via.placeholder.com/100x50?text=Celtiis" alt="Celtiis">
+        <img src="https://via.placeholder.com/100x50?text=Glo" alt="Glo">
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="three-boxes">
+    <div class="box">
+      <div class="number">1</div>
+      <h3> Choisissez la Recharge à Échanger</h3>
+      
+      <p>
+        Sélectionnez la recharge que vous souhaitez échanger. <br>
+        
+        Entrez le code de la recharge et le numéro de série si nécessaire.<br>
+        
+        Indiquez le montant de la recharge.</p>
+    </div>
+  
+    <div class="box">
+      <div class="number">2</div>
+      <h3>Sélectionnez la Recharge à Recevoir</h3>
+      <p>Choisissez la recharge que vous souhaitez recevoir en échange. <br>
+        
+        Indiquez la plateforme ou le type de crédit que vous voulez obtenir.<br>
+        
+        Vérifiez que le montant et la recharge correspondent à votre demande.</p>
+    </div>
+  
+    <div class="box">
+      <div class="number">3</div>
+      <h3>3. Entrez Vos Informations et Envoyez la Demande
+        Entrez l'adresse à laquelle vous souhaitez recevoir la nouvelle recharge.
+        
+        </h3>
+      <p>Entrez l'adresse à laquelle vous souhaitez recevoir la nouvelle recharge.<br>
+        
+        Vérifiez toutes les informations avant de soumettre la demande.<br>
+        
+        Une fois envoyée, vous recevrez un e-mail avec les détails de la nouvelle recharge.</p>
+    </div>
+  </section>
+
+
+
+    <!-- Section Formulaire -->
+<section class="form-section">
+    <div class="form-container">
+      <h2>Vérifiez instantanément le solde de votre recharge prépayée.</h2>
+      <p> Vous possédez un code prépayé ? Consultez immédiatement votre crédit en saisissant les informations liées à votre carte ci-dessous..</p>
+  
+      <form action="#" method="POST">
+        <label for="email">Adresse email</label>
+        <input type="email" id="email" name="email" required>
+  
+        <label for="carte">Sélectionner une carte</label>
+        <select id="carte" name="carte" required>
+          <option value="">-- Choisir une carte --</option>
+          <option value="mtn">MTN</option>
+          <option value="moov">Moov</option>
+          <option value="orange">Orange</option>
+          <option value="celtiis">Celtiis</option>
+          <option value="glo">Glo</option>
+        </select>
+  
+        <label for="code">Code de la recharge</label>
+        <input type="text" id="code" name="code" required>
+  
+        <label for="prix">Montant </label>
+        <input type="number" id="prix" name="prix" required>
+  
+        <label for="pays">Sélectionner un pays</label>
+        <select id="pays" name="pays" required>
+          <option value="">-- Choisir un pays --</option>
+          <option value="benin">Bénin</option>
+          <option value="togo">Togo</option>
+          <option value="coteivoire">Côte d’Ivoire</option>
+          <option value="niger">Niger</option>
+          <option value="burkina">Burkina Faso</option>
+        </select>
+  
+        <button type="submit">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>eRECHARGE</h3>
+        <p>
+            eRECHARGE est un service indépendant spécialisé dans l'échange, la vérification et le remboursement de recharges prépayées. Nous facilitons la gestion de cartes comme Transcash, PCS Mastercard, Paysafecard et bien d'autres. Toutes les marques citées appartiennent à leurs propriétaires respectifs. 
+            eRECHARGE n'est ni affilié, ni approuvé par ces sociétés.
+        </p>
+      </div>
+  
+      <div class="footer-section links">
+        <h4>Liens rapides</h4>
+        <ul>
+            <li>      <a href="activation.html">Demande d'activation</a></li>
+            <li><a href="remboursement.html">Demande de remboursement</a>></li>
+            <li><a href="verification.html">Vérification de solde</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+      </div>
+  
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> contact@monentreprise.com</p>
+        <p><i class="fas fa-phone"></i> +229 91 00 00 00</p>
+        <p><i class="fas fa-map-marker-alt"></i> Cotonou, Bénin</p>
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; eRECHARGE. Tous droits réservés.</p>
+    </div>
+  </footer>

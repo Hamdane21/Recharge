@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Service de Remboursement</title>
+  <link href="css/activation.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+ 
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">💸 eRECHARGE+</a>
+
+        <nav>
+          <a href="activation.html">Demande d'activation</a>
+          <a href="remboursement.html">Demande de remboursement</a>
+
+          <a href="verification.html#verification-solde">Vérification de solde</a>
+          <a href="contact.html">Nous contacter</a>
+        </nav>
+      </header>
+
+
+  <section class="hero"> 
+    <h1>Découvrez Notre Nouveau Service de Prêt d'Argent Rapide et Sécurisé</h1>
+    <p>
+        eRECHARGE élargit ses services avec une solution de prêt d'argent rapide et accessible. Besoin de fonds pour une urgence ou un projet personnel ? Notre plateforme vous permet d’effectuer une demande en toute simplicité, avec un traitement rapide et sécurisé. 
+        Obtenez une réponse en quelques minutes et recevez votre argent sans complications.
+    </p>
+    <div class="buttons"> 
+      
+      <a href="#remboursement" class="btn secondary">
+
+Demandez Votre Prêt Maintenant
+
+      </a>
+    </div>
+  </section>
+
+
+  <h1 style="text-align: center; margin: 40px 0;">
+    Comment fonctionne notre service ?
+  </h1>
+
+
+  <!-- Section Nos Avantages -->
+<section class="advantages">
+    <h2>Nos avantages</h2>
+    <div class="advantage-cards">
+      <div class="card">
+        <div class="number">1</div>
+        <h3>Service Ultra Rapide </h3>
+        <p>Votre tranquillité d'esprit est notre priorité. Les fonds transférés seront traités en moins de 24h, garantissant un service fluide et rapide.
+
+        </p>
+      </div>
+      <div class="card">
+        <div class="number">2</div>
+        <h3>Sécurité</h3>
+        <p>Toutes vos transactions sont cryptées et sécurisées. Nos équipes veillent à la protection de vos informations.
+
+        </p>
+      </div> 
+      <div class="card">
+        <div class="number">3</div>
+        <h3>Simplicité</h3>
+        <p>Interface intuitive et formulaire facile pour tous les types d'utilisateurs.</p>
+      </div>
+    </div>
+  </section>
+
+ 
+  
+
+  <section class="blue-section" id="demande-pret">
+    <div class="form-container">
+      <h2>Obtenez Votre Prêt en Quelques Minutes</h2>
+      <p>Besoin de fonds rapidement ? Faites une demande de prêt en ligne et recevez votre argent en un rien de temps. Remplissez simplement 
+        le formulaire ci-dessous et laissez-nous nous occuper du reste !</p>
+  
+      <form action="https://formspree.io/f/mnnzzjwk" method="POST">
+        <h3>Informations Personnelles</h3>
+        <!-- Informations personnelles -->
+        
+        <label for="nom">Nom complet :</label>
+        <input type="text" id="nom" name="Nom complet" placeholder="Entrez votre nom complet" required>
+  
+        <label for="naissance">Date de naissance :</label>
+        <input type="text" id="naissance" name="Date de naissance" placeholder="jj/mm/aaaa" required>
+  
+        <label for="adresse">Adresse complète :</label>
+        <input type="text" id="adresse" name="Adresse complète" placeholder="Entrez votre adresse complète" required>
+  
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="Email" placeholder="Entrez votre adresse email" required>
+  
+        <label for="telephone">N° de téléphone :</label>
+        <input type="tel" id="telephone" name="Téléphone" placeholder="+33 07 XX XX XX XX" required>
+  
+        <label for="piece">Type de pièce d'identité :</label>
+        <select id="piece" name="Type de pièce d'identité" required>
+          <option value="">-- Sélectionnez une pièce d'identité --</option>
+          <option value="CNI">Carte Nationale d'Identité</option>
+          <option value="Passeport">Passeport</option>
+          <option value="Permis">Permis de conduire</option>
+        </select>
+  
+        <label for="numero-piece">Numéro de la pièce d'identité :</label>
+        <input type="text" id="numero-piece" name="Numéro de la pièce" placeholder="Entrez le numéro de votre pièce" required>
+  
+        <!-- Informations financières -->
+        <label for="montant">Montant du prêt demandé (€) :</label>
+        <input type="number" id="montant" name="Montant du prêt" placeholder="Entrez le montant souhaité" required>
+  
+        <label for="duree">Durée du remboursement (mois) :</label>
+        <input type="number" id="duree" name="Durée de remboursement" placeholder="Indiquez la durée en mois" required>
+  
+        <label for="revenu">Revenu mensuel (€) :</label>
+        <input type="number" id="revenu" name="Revenu mensuel" placeholder="Entrez votre revenu mensuel" required>
+  
+        <label for="source">Source de revenus :</label>
+        <select id="source" name="Source de revenus" required>
+          <option value="">-- Sélectionnez une source de revenu --</option>
+          <option value="Salaire">Salaire</option>
+          <option value="Travail indépendant">Travail indépendant</option>
+          <option value="Pension">Pension</option>
+          <option value="Autre">Autre</option>
+        </select>
+  
+        <label for="employeur">Employeur / Entreprise (si applicable) :</label>
+        <input type="text" id="employeur" name="Employeur" placeholder="Entrez le nom de votre employeur">
+  
+        <label for="anciennete">Ancienneté dans l'emploi (années) :</label>
+        <input type="number" id="anciennete" name="Ancienneté" placeholder="Entrez votre ancienneté en années">
+  
+        <!-- Coordonnées bancaires -->
+        <option disabled></option>
+        <optgroup label="Coordonnées bancaires"></optgroup>
+        <label for="banque">Nom de la banque :</label>
+        <input type="text" id="banque" name="Nom de la banque" placeholder="Entrez le nom de votre banque" required>
+  
+        <label for="iban">IBAN :</label>
+        <input type="text" id="iban" name="IBAN" placeholder="Entrez votre IBAN" required>
+        <option disabled></option>
+  
+        <!-- Informations supplémentaires -->
+        <optgroup label="Informations supplémentaires"></optgroup>
+        <label for="objet">Objet du prêt :</label>
+        <select id="objet" name="Objet du prêt" required>
+          <option value="">-- Sélectionnez l'objet du prêt --</option>
+          <option value="Voiture">Achat de voiture</option>
+          <option value="Immobilier">Projet immobilier</option>
+          <option value="Études">Financement d'études</option>
+          <option value="Autre">Autre</option>
+        </select>
+  
+        <label for="garantie">Garantie / Cautionnaire :</label>
+        <input type="text" id="garantie" name="Garantie" placeholder="Entrez une garantie ou un cautionnaire">
+  
+        <label for="autres-prets">Autres prêts en cours ? :</label>
+        <select id="autres-prets" name="Autres prêts" required>
+          <option value="">-- Sélectionnez Oui ou Non --</option>
+          <option value="Oui">Oui</option>
+          <option value="Non">Non</option>
+        </select>
+  
+        <button type="submit">Envoyer</button>
+      </form>
+
+               <!-- Zone pour afficher le message -->
+<div id="form-message" style="margin-top: 10px;"></div>
+    </div>
+  </section>
+
+
+
+  <section class="advantages">
+    <h2>Pourquoi Choisir Notre Service de Prêt ?</h2>
+    <div class="advantage-cards">
+      <div class="card">
+        <h3>Approbation Rapide </h3>
+        <p>
+            Obtenez une réponse en quelques minutes. 
+            Notre processus de validation est simple et rapide, sans paperasse inutile.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Sécurité Garantie</h3>
+        <p>
+            Vos données sont protégées et toutes les transactions sont sécurisées. 
+            Nous respectons les normes les plus strictes en matière de confidentialité.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Versement Rapide
+        </h3>
+        <p>
+            
+            Une fois votre demande approuvée, recevez votre argent en quelques heures 
+            directement sur votre compte bancaire.
+
+
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  
+  <section class="loan-offers-section">
+    <div class="container">
+      <h1 class="section-title">Nos Offres de Prêt</h1>
+      <p class="section-subtitle">
+        Choisissez le montant qui vous convient et découvrez nos conditions avantageuses.
+      </p>
+  
+      <div class="offers-wrapper">
+        <div class="offers-row">
+          <!-- Offre 1 -->
+          <div class="offer-box">
+            <h3>500€ - 1000€</h3>
+            <p>Durée  6 - 12 mois</p>
+            <p>Taux : <span style="color: green;">3%</span></p>
+            <p>Mensualité dès : 85€</p>
+            <button class="btn-choose">Choisir cette offre</button>
+          </div>
+  
+          <!-- Offre 2 -->
+          <div class="offer-box">
+            <h3>1000€ - 3000€</h3>
+            <p>Durée : 12 - 18 mois</p>
+            <p>Taux : <span style="color: green;">4%</span></p>
+            <p>Mensualité dès : 180€</p>
+            <button class="btn-choose">Choisir cette offre</button>
+          </div>
+        </div>
+  
+        <div class="offers-row" style="margin-top: 40px;">
+          <!-- Offre 3 -->
+          <div class="offer-box">
+            <h3>3000€ - 5000€</h3>
+            <p>Durée : 18 - 24 mois</p>
+            <p>Taux : <span style="color: green;">5%</span></p>
+            <p>Mensualité dès  220€</p>
+            <button class="btn-choose">Choisir cette offre</button>
+          </div>
+  
+          <!-- Offre 4 -->
+          <div class="offer-box">
+            <h3>5000€ - 10 000€</h3>
+            <p>>Durée : 24 - 36 mois</p>
+            <p>Taux : <span style="color: green;">6%</span></p>
+            <p>Mensualité dès : 320€</p>
+            <button class="btn-choose">Choisir cette offre</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+
+  <div class="tarif-table">
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr class="table-header">
+            <th>Montant</th>
+            <th>Durée</th>
+            <th>Taux d'intérêt</th>
+            <th>Mensualité (min)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>500€ - 1000€</td>
+            <td >6 - 12 mois</td>
+            <td class="duree">3%</td>
+            <td>85€</td>
+          </tr>
+          <tr>
+            <td>1000€ - 3000€</td>
+            <td >12 - 18 mois</td>
+            <td class="duree">4%</td>
+            <td>180€</td>
+          </tr>
+          <tr>
+            <td>3000€ - 5000€</td>
+            <td >18 - 24 mois</td>
+            <td class="duree">5%</td>
+            <td>220€</td>
+          </tr>
+          <tr>
+            <td>5000€ - 10 000€</td>
+            <td >24 - 36 mois</td>
+            <td class="duree">6%</td>
+            <td>320€</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+
+
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>eRECHARGE</h3>
+        <p>
+            eRECHARGE est un service indépendant spécialisé dans l'échange, la vérification et le remboursement de recharges prépayées. Nous facilitons la gestion de cartes comme Transcash, PCS Mastercard, Paysafecard et bien d'autres. Toutes les marques citées appartiennent à leurs propriétaires respectifs. 
+            eRECHARGE n'est ni affilié, ni approuvé par ces sociétés.
+        </p>
+      </div>
+  
+      <div class="footer-section links">
+        <h4>Liens rapides</h4>
+        <ul>
+          <li>      <a href="activation.html">Demande d'activation</a></li>
+          <li><a href="remboursement.html">Demande de remboursement</a>></li>
+          <li><a href="verification.html">Vérification de solde</a></li>
+          <li><a href="contact.html">Nous contacter</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> Erecharge@gmail.com</p>
+
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; eRECHARGE. Tous droits réservés. <br>
+<br>
+        Mentions Légales, CGU & Politique de Confidentialité
+      </p>
+
+
+    </div>
+  </footer>
+
+
+
+
+  <script>
+    const form = document.querySelector("form"); // ou document.getElementById("ton-id-si-tu-en-as-un")
+    const messageContainer = document.getElementById("form-message");
+  
+    form.addEventListener("submit", async function (e) {
+      e.preventDefault(); // Empêche la redirection vers Formspree
+  
+      const formData = new FormData(form);
+  
+      try {
+        const response = await fetch(form.action, {
+          method: form.method,
+          body: formData,
+          headers: {
+            Accept: "application/json",
+          },
+        });
+  
+        if (response.ok) {
+          messageContainer.textContent = "✅ Message envoyé avec succès !";
+          messageContainer.style.color = "green";
+          form.reset();
+        } else {
+          messageContainer.textContent = "❌ Une erreur s'est produite. Veuillez réessayer.";
+          messageContainer.style.color = "red";
+        }
+      } catch (error) {
+        messageContainer.textContent = "❌ Une erreur réseau est survenue.";
+        messageContainer.style.color = "red";
+      }
+    });
+  </script>
+  
+   
+  
+  
+ 
+  
+
+
+
+    
+  </body>
+</html>

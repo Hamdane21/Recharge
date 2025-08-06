@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Service de Remboursement</title>
+  <link href="css/activation.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+ 
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">💸 eRECHARGE+</a>
+
+        <nav>
+          <a href="activation.html">Demande d'activation</a>
+          <a href="remboursement.html">Demande de remboursement</a>
+
+          <a href="verification.html#verification-solde">Vérification de solde</a>
+          <a href="contact.html">Nous contacter</a>
+        </nav>
+      </header>
+
+
+  <section class="hero">
+    <h1>Simplifiez le Remboursement de Vos Recharges Prépayées en Toute Sécurité</h1>
+    <p>
+        Chez eRECHARGE, nous facilitons le remboursement de vos recharges prépayées. Si vous avez acheté une recharge et souhaitez récupérer votre argent, notre plateforme vous permet de traiter rapidement et en toute sécurité votre demande. Suivez les étapes 
+        simples pour obtenir un remboursement complet, en toute transparence et rapidité.
+    </p>
+    <div class="buttons">
+      
+      <a href="#remboursement" class="btn secondary">Commencez votre Demande</a>
+    </div>
+  </section>
+
+
+ 
+
+  <section class="advantages">
+    
+    <div class="advantage-cards">
+      <div class="card">
+        <div class="number">1</div>
+        <h3>Remplissez Correctement le Formulaire</h3>
+      
+      <p>
+        Assurez-vous de remplir tous les champs requis.<br>
+        <br>
+        Les informations demandées incluent recharge, montant et code.<br>
+        <br>
+        Vérifiez les formats des codes.</p>
+
+      </div>
+
+      <div class="card">
+        <div class="number">2</div>
+        <h3>Vérifiez & Envoyez</h3>
+
+     
+      <p>Une fois envoyée, la demande ne pourra plus être modifiée. <br>
+        <br>
+        Cliquez sur "Envoyer" pour soumettre votre demande.<br>
+        <br>
+        Vous recevrez un e-mail de confirmation.</p>
+      </div> 
+
+      <div class="card">
+        <div class="number">3</div>
+        <h3>Assistance & Sécurité</h3>
+      <p>Besoin d’aide ? Contactez-nous à <a href="">support@erecharge.fr</a> <br>
+        <br>
+        Ne partagez jamais vos informations avec des tiers.<br>
+        <br>
+        En cas de problème, consultez notre FAQ ou contactez le support.</p>
+      </div>
+    </div>
+  </section>
+  
+
+
+  <section class="blue-section" id="remboursement">
+    <div class="form-container">
+      <h2>Rembourcement</h2>
+      <p>Veuillez remplir le formulaire ci-dessous</p>
+  
+      <form id="rechargeForm"  action="https://formspree.io/f/xgvzkqqp"
+      method="POST">
+        <label for="fullname">Nom et Prénom :</label>
+        <input type="text" id="fullname" name="fullname" required>
+  
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="paiement">Méthode de paiement</label>
+        <select id="paiement" name="paiement" required>
+          <option value="">-- Sélectionnez --</option>
+          <option value="virement">Virement Bancaire</option>
+          <option value="paypal">Paypal</option>
+          <option value="carte">Carte-cadeau</option>
+          <option value="crypto">Crypto-monnaie</option>
+          <option value="cheque">Chèque</option>
+        </select>
+  
+        <div id="paiementDetails"></div>
+
+  
+        <label for="numberOfRecharges">Nombre de recharges :</label>
+        <select id="numberOfRecharges" name="numberOfRecharges" required>
+          <option value="">-- Sélectionnez --</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+        </select>
+
+        <label for="pays">Sélectionnez le pays de provenance :</label>
+        <select id="pays" name="pays" required>
+          <optgroup label="Europe">
+            <option value="albanie">Albanie</option>
+  <option value="allemagne">Allemagne</option>
+  <option value="andorre">Andorre</option>
+  <option value="autriche">Autriche</option>
+  <option value="belgique">Belgique</option>
+  <option value="bielorussie">Biélorussie</option>
+  <option value="bosnie">Bosnie-Herzégovine</option>
+  <option value="bulgarie">Bulgarie</option>
+  <option value="croatie">Croatie</option>
+  <option value="chypre">Chypre</option>
+  <option value="danemark">Danemark</option>
+  <option value="espagne">Espagne</option>
+  <option value="estonie">Estonie</option>
+  <option value="finlande">Finlande</option>
+  <option value="france">France</option>
+  <option value="grece">Grèce</option>
+  <option value="hongrie">Hongrie</option>
+  <option value="irlande">Irlande</option>
+  <option value="islande">Islande</option>
+  <option value="italie">Italie</option>
+  <option value="kosovo">Kosovo</option>
+  <option value="lettonie">Lettonie</option>
+  <option value="liechtenstein">Liechtenstein</option>
+  <option value="lituanie">Lituanie</option>
+  <option value="luxembourg">Luxembourg</option>
+  <option value="macedoine">Macédoine du Nord</option>
+  <option value="malte">Malte</option>
+  <option value="moldavie">Moldavie</option>
+  <option value="monaco">Monaco</option>
+  <option value="montenegro">Monténégro</option>
+  <option value="norvege">Norvège</option>
+  <option value="pays-bas">Pays-Bas</option>
+  <option value="pologne">Pologne</option>
+  <option value="portugal">Portugal</option>
+  <option value="republique-tcheque">République tchèque</option>
+  <option value="roumanie">Roumanie</option>
+  <option value="royaume-uni">Royaume-Uni</option>
+  <option value="russie">Russie</option>
+  <option value="saint-marin">Saint-Marin</option>
+  <option value="serbie">Serbie</option>
+  <option value="slovaquie">Slovaquie</option>
+  <option value="slovenie">Slovénie</option>
+  <option value="suede">Suède</option>
+  <option value="suisse">Suisse</option>
+  <option value="ukraine">Ukraine</option>
+  <option value="vatican">Vatican</option>
+          </optgroup>
+        
+          <optgroup label="Asie">
+            <option value="afghanistan">Afghanistan</option>
+  <option value="arabie-saoudite">Arabie Saoudite</option>
+  <option value="armenie">Arménie</option>
+  <option value="azerbaidjan">Azerbaïdjan</option>
+
+  <option value="birmanie">Birmanie (Myanmar)</option>
+  <option value="brunei">Brunei</option>
+  <option value="cambodge">Cambodge</option>
+  <option value="chine">Chine</option>
+  <option value="coree-du-nord">Corée du Nord</option>
+  <option value="coree-du-sud">Corée du Sud</option>
+  <option value="emirats-arabes-unis">Émirats arabes unis</option>
+  <option value="georgie">Géorgie</option>
+  
+
+  <option value="iran">Iran</option>
+  <option value="iraq">Irak</option>
+  <option value="israel">Israël</option>
+  <option value="japon">Japon</option>
+  <option value="jordanie">Jordanie</option>
+  
+  <option value="koweit">Koweït</option>
+
+  <option value="malaisie">Malaisie</option>
+  <option value="maldives">Maldives</option>
+  <option value="mongolie">Mongolie</option>
+  <option value="nepal">Népal</option>
+
+  <option value="pakistan">Pakistan</option>
+  <option value="palestine">Palestine</option>
+  <option value="philippines">Philippines</option>
+  <option value="qatar">Qatar</option>
+  <option value="singapour">Singapour</option>
+  
+ 
+ 
+
+          </optgroup>
+        
+          <optgroup label="Amérique">
+            <option value="antigua-et-barbuda">Antigua-et-Barbuda</option>
+            <option value="bahamas">Bahamas</option>
+            <option value="barbade">Barbade</option>
+            <option value="belize">Belize</option>
+            <option value="canada">Canada</option>
+            <option value="costa-rica">Costa Rica</option>
+            <option value="cuba">Cuba</option>
+            <option value="dominique">Dominique</option>
+            <option value="el-salvador">El Salvador</option>
+            <option value="etats-unis">États-Unis</option>
+            <option value="grenade">Grenade</option>
+            <option value="guatemala">Guatemala</option>
+            <option value="haiti">Haïti</option>
+            <option value="honduras">Honduras</option>
+            <option value="jamaique">Jamaïque</option>
+            <option value="mexique">Mexique</option>
+            <option value="nicaragua">Nicaragua</option>
+            <option value="panama">Panama</option>
+            <option value="republique-dominicaine">République dominicaine</option>
+
+            <option value="sainte-lucie">Sainte-Lucie</option>
+          </optgroup>
+        </select>
+        
+  
+        <div id="rechargesContainer"></div>
+  
+        <button type="submit">Envoyer</button>
+      </form>
+      <div id="form-message" style="margin-top: 10px;"></div>
+    </div>
+  </section>
+
+
+  <section class="advantages">
+    <h2>Nos avantages</h2>
+    <div class="advantage-cards">
+      <div class="card">
+        <h3>Activation Instantanée </h3>
+        <p>
+            Profitez d'une activation 
+            rapide et sans attente. Dès que votre demande est validée, votre recharge est activée en quelques instants pour vous permettre d'utiliser votre crédit immédiatement.
+
+        </p>
+      </div>
+      <div class="card">
+        <h3>Processus Sécurisé</h3>
+        <p>
+            Vos informations sont protégées à chaque étape. Grâce à notre système de sécurité avancé, toutes les transactions et 
+            activations sont cryptées pour garantir votre tranquillité d’esprit.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Assistance 24/7</h3>
+        <p>
+            
+Un problème lors de l’activation ? Notre support est disponible jour et nuit pour vous aider en cas de besoin. Nous sommes là pour répondre
+ à toutes vos questions et garantir une activation sans souci.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+        
+  <section class="tarif-table">
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr class="table-title">
+            <th colspan="3">Frais de Recharge</th>
+          </tr>
+          <tr class="table-header">
+            <th>Plage de Montant</th>
+            <th>Frais (%)</th>
+            <th>Montant Reçu</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10 € - 49 €</td>
+            <td>4 %</td>
+            <td>Ex: 49 € → 47,04 €</td>
+          </tr>
+          <tr>
+            <td>50 € - 100 €</td>
+            <td>3 %</td>
+            <td>Ex: 100 € → 97 €</td>
+          </tr>
+          <tr>
+            <td>101 € - 200 €</td>
+            <td>2.5 %</td>
+            <td>Ex: 200 € → 195 €</td>
+          </tr>
+          <tr>
+            <td>201 € - 500 €</td>
+            <td>2 %</td>
+            <td>Ex: 500 € → 490 €</td>
+          </tr>
+          <tr>
+            <td>501 € - 1 000 €</td>
+            <td>1.5 %</td>
+            <td>Ex: 1 000 € → 985 €</td>
+          </tr>
+          <tr>
+            <td>Au-delà de 1 000 €</td>
+            <td>1 %</td>
+            <td>Ex: 1 500 € → 1 485 €</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+
+  
+
+
+  <script>
+    const paiementSelect = document.getElementById('paiement');
+    const paiementDetails = document.getElementById('paiementDetails');
+  
+    paiementSelect.addEventListener('change', function () {
+      paiementDetails.innerHTML = ''; // Réinitialise les champs
+  
+      switch (this.value) {
+        case 'virement':
+          paiementDetails.innerHTML = `
+            <label for="iban">IBAN :</label>
+            <input type="text" id="iban" name="iban" 
+            placeholder="FRXX XXXX XXXX XXXX XXXX XXXX XXXX" required>
+  
+            <label for="banque">Nom du titulaire :</label>
+            <input type="text" id="banque" name="banque" placeholder="Nom du titulaire du compte
+            " required>
+          `;
+          break;
+  
+        case 'paypal':
+          paiementDetails.innerHTML = `
+            <label for="paypalEmail">Email PayPal :</label>
+            <input type="email" id="paypalEmail"  name="paypalEmail" placeholder="exemple@mail.com" required>
+          
+          <label for="banque">Titulaire du compte Paypal :</label>
+            <input type="text" id="banque" name="banque" placeholder="Nom du titulaire du compte
+            " required>
+            `;
+          break;
+  
+        case 'carte':
+          paiementDetails.innerHTML = `
+            
+          <label for="carteType">Type de Carte :</label>
+                    <select id="carte" name="carte" required>
+            <option value="">-- Sélectionnez une carte --</option>
+              <option value="amazon">Amazon</option>
+  <option value="googleplay">Google Play</option>
+  <option value="itunes">Apple / iTunes</option>
+  <option value="steam">Steam</option>
+  <option value="playstation">PlayStation Store</option>
+  <option value="xbox">Xbox / Microsoft</option>
+  <option value="netflix">Netflix</option>
+  <option value="spotify">Spotify</option>
+  <option value="ebay">eBay</option>
+  <option value="roblox">Roblox</option>
+  <option value="nintendo">Nintendo eShop</option>
+  <option value="zalando">Zalando</option>
+  <option value="uber">Uber</option>
+  <option value="facebook">Facebook</option>
+  <option value="riotgames">Riot Games</option>
+        </select>
+          
+          
+          <label for="carteCode">Code de la Carte Cadeau :</label>
+            <input type="text" id="carteCode" name="carteCode" 
+            placeholder="Code"required>
+  
+          `;
+          break;
+  
+        case 'crypto':
+          paiementDetails.innerHTML = `
+            <label for="cryptoType">Type de Crypto :</label>
+             <select id="carte" name="carte" required>
+            <option value="">-- Sélectionnez une carte --</option>
+              <option value="amazon">Bitcoin"</option>
+  <option value="googleplay">Ethereum</option>
+  <option value="itunes">Tether (USDT)</option>
+  <option value="steam">Binance Coin</option>
+  <option value="playstation">Litecoin</option>
+  <option value="xbox">Litecoin</option>
+  <option value="netflix">Dogecoin</option>
+  <option value="spotify">Cardano</option>
+  <option value="ebay">USD Coin (USDC)</option>
+  <option value="roblox">Tron (TRX)</option>
+  
+        </select>
+          
+          <label for="wallet">Adresse du Wallet :</label>
+            <input type="text" id="wallet" name="wallet" 
+            placeholder="Adresse du wallet"required>
+  
+            
+          `;
+          break;
+  
+        case 'cheque':
+          paiementDetails.innerHTML = `
+            <label for="nomCheque">Nom du Bénéficiaire :</label>
+            <input type="text" id="nomCheque" name="nomCheque" 
+            placeholder="Nom et Prenom" required>
+  
+            <label for="adresseCheque">Adresse d'envoi :</label>
+            <input type="text" id="adresseCheque" name="adresseCheque" 
+            placeholder="Adresse postale" required>
+          `;
+          break;
+      }
+    });
+  </script>
+
+
+  <script>
+    document.getElementById('numberOfRecharges').addEventListener('change', function () {
+      const container = document.getElementById('rechargesContainer');
+      container.innerHTML = ""; // Réinitialise les champs
+    
+      const count = parseInt(this.value);
+    
+      for (let i = 1; i <= count; i++) {
+        const group = document.createElement('div');
+        group.classList.add('recharge-group');
+    
+        group.innerHTML = `
+          <h5>Informations de la recharge ${i}</h5>
+          
+          <label for="type${i}">Type de recharge :</label>
+          <select name="type${i}" id="type${i}" required>
+            <option value="">-- Sélectionner le type de recharge --</option>
+            <option value="MTN">Transcash</option>
+            <option value="MOOV">Pcs</option>
+            <option value="ORANGE">Neosurf</option>
+             <option value="ORANGE">Paysafcard</option>
+              <option value="ORANGE">Itunes/Apple Gird Card</option>
+               <option value="ORANGE">Steam</option>
+                <option value="ORANGE">Autre</option>
+          </select>
+    
+          <label for="code${i}">Code de la recharge ${i} :</label>
+          <input type="text" name="code${i}" id="code${i}" required>
+    
+          <label for="montant${i}">Montant :</label>
+          <input type="number" name="montant${i}" id="montant${i}" required>
+        `;
+    
+        container.appendChild(group);
+      }
+    });
+    </script>
+
+
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>eRECHARGE</h3>
+        <p>
+            eRECHARGE est un service indépendant spécialisé dans l'échange, la vérification et le remboursement de recharges prépayées. Nous facilitons la gestion de cartes comme Transcash, PCS Mastercard, Paysafecard et bien d'autres. Toutes les marques citées appartiennent à leurs propriétaires respectifs. 
+            eRECHARGE n'est ni affilié, ni approuvé par ces sociétés.
+        </p>
+      </div>
+  
+      <div class="footer-section links">
+        <h4>Liens rapides</h4>
+        <ul>
+            <li>      <a href="activation.html">Demande d'activation</a></li>
+            <li><a href="remboursement.html">Demande de remboursement</a>></li>
+            <li><a href="verification.html">Vérification de solde</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+      </div>
+  
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> Erecharge@gmail.com</p>
+
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; eRECHARGE. Tous droits réservés. <br>
+<br>
+        Mentions Légales, CGU & Politique de Confidentialité
+      </p>
+
+
+    </div>
+  </footer>
+
+  <script>
+    const form = document.querySelector("form"); // ou document.getElementById("ton-id-si-tu-en-as-un")
+    const messageContainer = document.getElementById("form-message");
+  
+    form.addEventListener("submit", async function (e) {
+      e.preventDefault(); // Empêche la redirection vers Formspree
+  
+      const formData = new FormData(form);
+  
+      try {
+        const response = await fetch(form.action, {
+          method: form.method,
+          body: formData,
+          headers: {
+            Accept: "application/json",
+          },
+        });
+  
+        if (response.ok) {
+          messageContainer.textContent = "✅ Message envoyé avec succès !";
+          messageContainer.style.color = "green";
+          form.reset();
+        } else {
+          messageContainer.textContent = "❌ Une erreur s'est produite. Veuillez réessayer.";
+          messageContainer.style.color = "red";
+        }
+      } catch (error) {
+        messageContainer.textContent = "❌ Une erreur réseau est survenue.";
+        messageContainer.style.color = "red";
+      }
+    });
+  </script>
+    
+    
+</body>
+</html>

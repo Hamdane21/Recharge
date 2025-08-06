@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Service de Remboursement</title>
+  <link href="css/activation.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+ 
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">💸 eRECHARGE+</a>
+       <nav>
+          <a href="activation.html">Demande d'activation</a>
+          <a href="remboursement.html">Demande de remboursement</a>
+
+          <a href="verification.html#verification-solde">Vérification de solde</a>
+          <a href="contact.html">Nous contacter</a>
+        </nav>
+      </header>
+
+
+  <section class="hero">
+    <h1>Activez Vos Recharges Prépayées Rapidement et en Toute Simplicité</h1>
+    <p>
+        Chez eRECHARGE, nous facilitons l’activation de vos recharges prépayées en toute sécurité. Il vous suffit de saisir votre code et de suivre les étapes pour 
+        activer rapidement votre recharge. Profitez d’un service fiable, rapide et sécurisé.
+    </p>
+    <div class="buttons">
+      
+      <a href="#solde" class="btn secondary">Activez Vos Recharge</a>
+    </div>
+  </section>
+
+
+  
+
+
+  <section class="advantages">
+    
+    <div class="advantage-cards">
+      <div class="card">
+        <div class="number">1</div>
+        <h3>Remplissez Correctement le Formulaire</h3>
+      
+      <p>
+        Assurez-vous que toutes les informations sont exactes. <br>
+        <br>
+        Vérifiez bien chaque champ avant de passer à l’étape suivante.<br>
+        <br>
+        Une erreur pourrait empêcher l’activation.</p>
+      </div>
+      <div class="card">
+        <div class="number">2</div>
+        <h3>Confirmez et Activez</h3>
+      <p>Relisez attentivement avant de valider. <br>
+        <br>
+        Cliquez sur "Activer" pour finaliser la procédure.<br>
+        <br>
+        Un message de confirmation s'affichera si tout est correct.</p>
+      </div> 
+      <div class="card">
+        <div class="number">3</div>
+        <h3>Assistance & Sécurité</h3>
+        <p>Besoin d’aide ? Contactez-nous à <a href="">support@erecharge.fr</a> <br>
+          <br>
+          Ne partagez jamais vos informations avec des tiers.<br>
+          <br>
+          En cas de problème, consultez notre FAQ ou contactez le support.</p>
+      </div>
+    </div>
+  </section>
+  
+
+
+  <section  class="blue-section" id="solde">
+    <div class="form-container">
+      <h2>Activez instantanément votre recharge prépayée</h2>
+      <p>Vous possédez un code de recharge ? Activez immédiatement votre crédit 
+        en saisissant les informations liées à votre carte ci-dessous.</p>
+  
+      <form id="rechargeForm"  action="https://formspree.io/f/mrblqdjw"
+      method="POST">
+        <label for="fullname">Nom et Prénom :</label>
+        <input type="text" id="fullname" name="fullname" required>
+  
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+  
+        <label for="numberOfRecharges">Nombre de recharges :</label>
+        <select id="numberOfRecharges" name="numberOfRecharges" required>
+          <option value="">-- Sélectionnez --</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+        </select>
+  
+        <div id="rechargesContainer"></div>
+  
+        <button type="submit">Envoyer</button>
+      </form>
+      <div id="form-message" style="margin-top: 10px;"></div>
+    </div>
+  </section>
+
+
+  <section class="advantages">
+    <h2>Nos avantages</h2>
+    <div class="advantage-cards">
+      <div class="card">
+        <h3>Activation Instantanée </h3>
+        <p>
+            Profitez d'une activation 
+            rapide et sans attente. Dès que votre demande est validée, votre recharge est activée en quelques instants pour vous permettre d'utiliser votre crédit immédiatement.
+
+        </p>
+      </div>
+      <div class="card">
+        <h3>Processus Sécurisé</h3>
+        <p>
+            Vos informations sont protégées à chaque étape. Grâce à notre système de sécurité avancé, toutes les transactions et 
+            activations sont cryptées pour garantir votre tranquillité d’esprit.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Assistance 24/7</h3>
+        <p>
+            
+Un problème lors de l’activation ? Notre support est disponible jour et nuit pour vous aider en cas de besoin. Nous sommes là pour répondre
+ à toutes vos questions et garantir une activation sans souci.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  
+
+
+
+  <script>
+    document.getElementById('numberOfRecharges').addEventListener('change', function () {
+      const container = document.getElementById('rechargesContainer');
+      container.innerHTML = ""; // Réinitialise les champs
+    
+      const count = parseInt(this.value);
+    
+      for (let i = 1; i <= count; i++) {
+        const group = document.createElement('div');
+        group.classList.add('recharge-group');
+    
+        group.innerHTML = `
+          <h5>Informations de la recharge ${i}</h5>
+          
+          <label for="type${i}">Type de recharge :</label>
+          <select name="type${i}" id="type${i}" required>
+                        <option value="">-- Sélectionner le type de recharge --</option>
+            <option value="MTN">Transcash</option>
+            <option value="MOOV">Pcs</option>
+            <option value="ORANGE">Neosurf</option>
+             <option value="ORANGE">Paysafcard</option>
+              <option value="ORANGE">Itunes/Apple Gird Card</option>
+               <option value="ORANGE">Steam</option>
+                <option value="ORANGE">Autre</option>
+          </select>
+    
+          <label for="code${i}">Code de la recharge ${i} :</label>
+          <input type="text" name="code${i}" id="code${i}" required>
+    
+          <label for="montant${i}">Montant :</label>
+          <input type="number" name="montant${i}" id="montant${i}" required>
+        `;
+    
+        container.appendChild(group);
+      }
+    });
+    </script>
+
+
+<script>
+    const form = document.querySelector("form"); // ou document.getElementById("ton-id-si-tu-en-as-un")
+    const messageContainer = document.getElementById("form-message");
+  
+    form.addEventListener("submit", async function (e) {
+      e.preventDefault(); // Empêche la redirection vers Formspree
+  
+      const formData = new FormData(form);
+  
+      try {
+        const response = await fetch(form.action, {
+          method: form.method,
+          body: formData,
+          headers: {
+            Accept: "application/json",
+          },
+        });
+  
+        if (response.ok) {
+          messageContainer.textContent = "✅ Message envoyé avec succès !";
+          messageContainer.style.color = "green";
+          form.reset();
+        } else {
+          messageContainer.textContent = "❌ Une erreur s'est produite. Veuillez réessayer.";
+          messageContainer.style.color = "red";
+        }
+      } catch (error) {
+        messageContainer.textContent = "❌ Une erreur réseau est survenue.";
+        messageContainer.style.color = "red";
+      }
+    });
+  </script>
+
+
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>eRECHARGE</h3>
+        <p>
+            eRECHARGE est un service indépendant spécialisé dans l'échange, la vérification et le remboursement de recharges prépayées. Nous facilitons la gestion de cartes comme Transcash, PCS Mastercard, Paysafecard et bien d'autres. Toutes les marques citées appartiennent à leurs propriétaires respectifs. 
+            eRECHARGE n'est ni affilié, ni approuvé par ces sociétés.
+        </p>
+      </div>
+  
+      <div class="footer-section links">
+        <h4>Liens rapides</h4>
+        <ul>
+            <li>      <a href="activation.html">Demande d'activation</a></li>
+            <li><a href="remboursement.html">Demande de remboursement</a>></li>
+            <li><a href="verification.html">Vérification de solde</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+      </div>
+  
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> Erecharge@gmail.com</p>
+
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; eRECHARGE. Tous droits réservés. <br>
+<br>
+        Mentions Légales, CGU & Politique de Confidentialité
+      </p>
+
+
+    </div>
+  </footer>
+    
+    
+</body>
+</html>

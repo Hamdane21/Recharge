@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Service de Remboursement</title>
+  <link href="css/index.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .form-section label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 6px;
+      margin-top: 15px;
+    }
+  
+    .form-section input,
+    .form-section select,
+    .form-section textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+  
+    .form-section button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #2b72ff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  
+    .form-section button:hover {
+      background-color: #1a5cd1;
+    }
+  </style>
+ 
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">💸 eRECHARGE+</a>
+    <nav>
+        <a href="activation.html">Demande d'activation</a>
+        <a href="remboursement.html">Demande de remboursement</a>
+
+        <a href="#verification-solde">Vérification de solde</a>
+        <a href="contact.html">Nous contacter</a>
+      </nav>
+  </header>
+
+
+  <section class="hero">
+    <h1>Une question ? Besoin d’aide ?</h1>
+    <p>
+        Notre équipe est à votre écoute pour toute demande d’information. N’hésitez pas à 
+        nous écrire, nous vous répondrons dans les plus brefs délais.
+
+
+    </p>
+    <div class="buttons">
+        <a href="remboursement.html" class="btn secondary">
+
+            Nous écrire</a>
+
+    </div>
+  </section>
+
+
+ 
+
+   
+
+
+  
+  
+  <!-- Section Formulaire -->
+  <section class="form-section">
+    <div class="form-container">
+      <h2>Nous contacter</h2>
+  
+      <form action="https://formspree.io/f/xrblqddw" method="POST">
+        <label for="email">Adresse email</label>
+        <input type="email" id="email" name="email" required>
+  
+        <label for="carte">Problème</label>
+        <select id="carte" name="carte" required>
+          <option value="">-- Sélectionnez un sujet --</option>
+          <option value="mtn">Je souhaite en savoir plus sur le nouveau système de pret.</option>
+          <option value="moov">J'ai besoin d'information supplémentairees sur votre service.</option>
+          <option value="orange">J'ai effectué la conversion mais je n'est pa reçu les fonds.</option>
+          <option value="celtiis">Ma transaction a échoué en raison d'une erreur technique.</option>
+          <option value="glo">Le traitement de ma conversion prend plus de temps que prévu.</option>
+          <option value="glo">Je n'arrive pas à obtenir de l'aide du service client.</option>
+          <option value="glo">J'ai saisi incorrectement les informations de recharge ou de compte bancaire.</option>
+          <option value="glo">La plateforme ne supporte pas mon type de recharge ou de compte bancaire.</option>
+          <option value="glo">Je suis confronté a des limites de montant pour la conversion.</option>
+          <option value="glo">Je souhaite signaler un probleme technique sur la plateforme.</option>
+          <option value="glo">J'aimerais annuler une transaction en cours. ></option>
+        </select>
+  
+        <label for="code">Message</label>
+        <textarea id="code" name="code" rows="6" placeholder="Exprimez-vous ici..." required></textarea>
+  
+        <button type="submit">Envoyer</button>
+      </form>
+  
+      <div id="form-message" style="margin-top: 10px;"></div>
+    </div>
+  </section>
+
+
+
+  <!-- SECTION RESPONSIVE CLIQUABLE -->
+<section class="clickable-section">
+    <div class="container">
+      <h2>Découvrez nos services en un clic</h2>
+      <p>Choisissez une option ci-dessous pour gérer vos recharges, 
+        remboursements ou autres services.</p>
+  
+      <div class="cards">
+        <a href="remboursement.html" class="card">
+          <h3>Demande de remboursement
+            </h3>
+          <p>Réclamez un remboursement de vos crédits inutilisés.</p>
+        </a>
+        <a href="activation.html" class="card">
+          <h3>Demande d'activation
+            
+            
+            </h3>
+          <p>Activez vos recharges en quelques clics.</p>
+        </a>
+        <a href="verification.html" class="card">
+          <h3>Verification du solde</h3>
+          <p>Verifier vos recharges en quelques clics.</p>
+        </a>
+        <a href="activation.html" class="card">
+          <h3>Demande de prêt d'argent
+            </h3>
+          <p>Obtenez un prêt d'argent instantané selon vos besoins.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+  
+
+
+  
+
+
+
+
+   
+
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>eRECHARGE</h3>
+        <p>
+            eRECHARGE est un service indépendant spécialisé dans l'échange, la vérification et le remboursement de recharges prépayées. Nous facilitons la gestion de cartes comme Transcash, PCS Mastercard, Paysafecard et bien d'autres. Toutes les marques citées appartiennent à leurs propriétaires respectifs. 
+            eRECHARGE n'est ni affilié, ni approuvé par ces sociétés.
+        </p>
+      </div>
+  
+      <div class="footer-section links">
+        <h4>Liens rapides</h4>
+        <ul>
+            <li>      <a href="activation.html">Demande d'activation</a></li>
+            <li><a href="remboursement.html">Demande de remboursement</a>></li>
+            <li><a href="verification.html">Vérification de solde</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+      </div>
+  
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> Erecharge@gmail.com</p>
+
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; eRECHARGE. Tous droits réservés. <br>
+<br>
+        Mentions Légales, CGU & Politique de Confidentialité
+      </p>
+
+
+    </div>
+  </footer>
+  
+
+
+  <script>
+    const form = document.querySelector("form"); // ou document.getElementById("ton-id-si-tu-en-as-un")
+    const messageContainer = document.getElementById("form-message");
+  
+    form.addEventListener("submit", async function (e) {
+      e.preventDefault(); // Empêche la redirection vers Formspree
+  
+      const formData = new FormData(form);
+  
+      try {
+        const response = await fetch(form.action, {
+          method: form.method,
+          body: formData,
+          headers: {
+            Accept: "application/json",
+          },
+        });
+  
+        if (response.ok) {
+          messageContainer.textContent = "✅ Message envoyé avec succès !";
+          messageContainer.style.color = "green";
+          form.reset();
+        } else {
+          messageContainer.textContent = "❌ Une erreur s'est produite. Veuillez réessayer.";
+          messageContainer.style.color = "red";
+        }
+      } catch (error) {
+        messageContainer.textContent = "❌ Une erreur réseau est survenue.";
+        messageContainer.style.color = "red";
+      }
+    });
+  </script>
+  
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+
+</body>
+</html>
